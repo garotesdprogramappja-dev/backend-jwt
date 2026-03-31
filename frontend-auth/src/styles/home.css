@@ -1,0 +1,17 @@
+.home-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    min-width: 300px;
+}
+
+.home-box h1 {
+    margin-bottom: 10px;
+}
